@@ -1,0 +1,120 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+}
+
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px;
+}
+
+
+h1 {
+    text-align: center;
+}
+
+
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+
+input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+
+button {
+
+    padding: 12px 20px;
+
+    background: black;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+}
+
+
+.card {
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 12px;
+
+    margin-bottom: 20px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+
+.result-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3,1fr);
+
+    gap: 20px;
+
+}
+
+
+table {
+
+    width:100%;
+
+    background:white;
+
+    border-collapse:collapse;
+
+}
+
+
+td,th {
+
+    padding:12px;
+
+    text-align:left;
+
+}
+
+
+footer {
+
+    text-align:center;
+
+    margin-top:40px;
+
+}
+.error-box{
+
+    background:#ffe5e5;
+
+    color:#b00020;
+
+    padding:15px;
+
+    margin-bottom:20px;
+
+    border-left:5px solid red;
+
+    border-radius:8px;
+
+    font-weight:bold;
+
+}
